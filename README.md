@@ -9,7 +9,7 @@
 [![Kick Stream Tweaks preview](https://raw.githubusercontent.com/ebayybe/kick-stream-tweaks/main/Photo/kick-stream.png)](https://github.com/ebayybe/kick-stream-tweaks/blob/main/Photo/kick-stream.png)
 
 
-[![Version](https://img.shields.io/badge/version-1.3.2-53fc18?style=flat-square)](https://github.com/ebayybe/kick-stream-tweaks/releases)
+[![Version](https://img.shields.io/badge/version-1.3.3-53fc18?style=flat-square)](https://github.com/ebayybe/kick-stream-tweaks/releases)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](./LICENSE)
 [![Languages](https://img.shields.io/badge/languages-38-8a5cf6?style=flat-square)](#languages)
 [![Userscript](https://img.shields.io/badge/Tampermonkey%20%7C%20Violentmonkey-supported-orange?style=flat-square)](#installation)
@@ -35,6 +35,9 @@
 - **Animations you control.** Live preview, three presets and separate opening, hover and indicator effects. Respects the system "reduce motion" setting.
 - **38 languages** with flags. The interface follows your browser language on first run and remembers your choice afterwards.
 - **Private by design.** Everything stays in your browser. No telemetry, no network requests.
+
+- **Startup loading screen.** Show the Kick-style loading screen while the script initializes. This takes effect on the next full page load. (Appearance).
+- **Loading indicator for page navigation.** Show a slim bar at the top during Kick page navigation when the transition takes longer than 500 ms. (Appearance).
 
 <a id="installation"></a>
 ## Installation
